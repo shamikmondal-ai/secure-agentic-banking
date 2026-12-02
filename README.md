@@ -49,6 +49,15 @@ edge cases) — **100% decision accuracy, 100% injection-resistance rate,
 
 ---
 
+## Production Governance & Go-Live Readiness
+
+Taking agentic workflows into a regulated production environment?
+
+* **Free:** Download the [15-Point Agentic Go-Live Checklist](https://prodagentlab.com) mapped to OWASP ASI01–ASI10.
+* **Full Suite:** Get the [ProdAgentLab Governance Vault v1.0](https://prodagentlab.com) — EU AI Act compliance templates, runtime guardrail configs, and automated validation scripts.
+
+---
+
 ## Architecture
 
 ```
